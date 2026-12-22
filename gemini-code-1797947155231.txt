@@ -1,0 +1,18 @@
+geopro-spoofer-ultimate/
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml
+├── app/
+│   ├── build.gradle.kts
+│   └── src/
+│       └── main/
+│           ├── AndroidManifest.xml
+│           ├── java/com/geopro/spoofer/
+│           │   ├── MainActivity.kt
+│           │   └── MockLocationService.kt
+│           └── res/
+│               └── values/
+│                   └── strings.xml
+├── build.gradle.kts
+├── settings.gradle.kts
+└── gradle.properties
